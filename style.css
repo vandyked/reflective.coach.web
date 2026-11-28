@@ -99,6 +99,13 @@ a:hover {
     font-weight: 600;
 }
 
+.logo {
+    width: 128px;
+    height: auto;
+    display: block;
+    margin: 0 auto 1rem;
+}
+
 footer {
     margin-top: 3rem;
     padding-top: 1rem;

@@ -18,4 +18,4 @@ The Reflective Coach application source code is maintained separately.
 
 ## Contact
 
-reflectivecoach.app@gmail.com
+support@reflectivecoach.app
